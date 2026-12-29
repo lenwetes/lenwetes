@@ -1,16 +1,21 @@
-## Hi there 👋
+# ¡Hola! Soy Lenwetes 👋
 
-<!--
-**lenwetes/lenwetes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Colombia · 💻 Desarrollo web · 🌱 Siempre aprendiendo
 
-Here are some ideas to get you started:
+Me gusta crear y mejorar proyectos web, explorar nuevas tecnologías y convertir ideas en soluciones útiles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías
+
+- **Lenguajes y herramientas:** PHP, TypeScript, JavaScript, HTML y CSS
+- **También trabajo con:** Blade
+
+## Proyectos
+
+- [restomaster](https://github.com/lenwetes/restomaster) — PHP
+- [appcopetraes](https://github.com/lenwetes/appcopetraes) — TypeScript
+- [slp](https://github.com/lenwetes/slp) — TypeScript
+- [shushixpress](https://github.com/lenwetes/shushixpress) — Blade
+
+## Conectemos
+
+Explora mis repositorios y escríbeme por GitHub si quieres conversar sobre un proyecto o colaborar.
